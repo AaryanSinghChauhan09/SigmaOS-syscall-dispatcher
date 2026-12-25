@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-syscall-dispatcher
-- **Description:** Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)
-- **Implementation:** Rust — 3 source file(s), ~494 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Description:** Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook
+- **Implementation:** Rust — 3 source file(s), ~1467 LOC + 1 shell script(s), ~76 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** chore: onboard to fleet standard (docs, manifest contract, interconnect) (2026-12-25)
-- **Working tree:** clean
+- **Working tree:** 10 uncommitted change(s)
 
 ## Connection status
 
@@ -20,16 +20,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** sigmaos-syscall-dispatcher
-- **Depends on:** SigmaOS-system
+- **Provides:** syscall-table, syscall-dispatch, syscall-audit
+- **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests
-- Declared next milestone: Hardware and runtime integration
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** real handler backends, arg validation schemas, seccomp-rule compilation, compat ABI tables
+- **Test evidence:** 8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter)
+- Declared next milestone: real handler backends, arg validation schemas, seccomp-rule compilation, compat ABI tables
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

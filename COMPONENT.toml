@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-syscall-dispatcher"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)"
+description = "Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook"
 upstream = []
 
 [contract]
-provides = ["sigmaos-syscall-dispatcher"]
-depends_on = ["SigmaOS-system"]
+provides = ["syscall-table", "syscall-dispatch", "syscall-audit"]
+depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter)"
+next_milestone = "real handler backends, arg validation schemas, seccomp-rule compilation, compat ABI tables"
