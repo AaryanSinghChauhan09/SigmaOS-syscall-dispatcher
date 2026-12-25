@@ -1,6 +1,6 @@
 # SigmaOS-syscall-dispatcher
 
-SigmaOS SigmaOS-syscall-dispatcher component
+Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)
 
 - **Category:** System Services
 - **Engine:** syscall-dispatcher

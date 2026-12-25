@@ -4,12 +4,12 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS SigmaOS-syscall-dispatcher component"
+description = "Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired)"
 upstream = []
 
 [contract]
-provides = ["component"]
-depends_on = []
+provides = ["sigmaos-syscall-dispatcher"]
+depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Scaffold"
