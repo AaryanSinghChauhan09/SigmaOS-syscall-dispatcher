@@ -23,3 +23,16 @@ Single mechanism-only module; handlers are `Arc<dyn Fn>` — no unsafe, no real 
 ## 4. Honest limits & scope split
 
 Dispatch/routing layer only — no syscall execution, registers, or personality emulation. Distinct from published `SigmaOS-seccomp` (BPF policy filtering) — this owns the nr→handler table and audit records. Compat ABI tables (ia32/x32) are a next milestone.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** real handler backends, arg validation schemas, seccomp-rule compilation, compat ABI tables
+- **Test evidence:** 8 tests green; CLI e2e verified (demo dispatch sequence with ENOSYS, names --filter)
+- Declared next milestone: real handler backends, arg validation schemas, seccomp-rule compilation, compat ABI tables
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
