@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-syscall-dispatcher
 - **Description:** Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook
-- **Implementation:** Rust — 3 source file(s), ~1467 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 3 source file(s), ~1467 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Beta
-- **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: onboard to fleet standard (docs, manifest contract, interconnect) (2026-12-25)
-- **Working tree:** 10 uncommitted change(s)
+- **Tests:** no `tests/` dir · **CI workflows:** 2
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
