@@ -1,6 +1,7 @@
 ## SigmaOS-syscall-dispatcher
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-syscall-dispatcher — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-syscall-dispatcher — Regression Matrix
 - [SIGMAOS-SYSCALL-DISPATCHER_Wiki](SIGMAOS-SYSCALL-DISPATCHER_Wiki.md) — SigmaOS-SigmaOS-syscall-dispatcher Component Wiki
 
