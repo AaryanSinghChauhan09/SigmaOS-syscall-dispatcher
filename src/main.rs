@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-syscall-dispatcher — dispatcher CLI.
 //!
 //!   names [--filter SUBSTR]     list known x86_64 syscall names/numbers
